@@ -55,7 +55,7 @@ every project ships with automated tests and a green CI pipeline.
 <details>
 <summary>Seminars, workshops & training</summary>
 
-- AMD Classroom Universitas Andalas, AMD Indonesia (Sep 2025)
+- AMD Classroom Universitas Andalas, AMD Indonesia (Aug 2025)
 - Kuliah Umum "Perkembangan AI di Perbankan", BNI × Universitas Andalas (Sep 2025)
 - Webinar Sosialisasi Sertifikasi Kompetensi, LSP P1 Universitas Andalas (2025)
 - Kuliah Umum "Inovasi & Adaptasi di Era Digital", Bank BTN (Sep 2024)
