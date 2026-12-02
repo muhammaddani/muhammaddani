@@ -31,8 +31,11 @@ every project ships with automated tests and a green CI pipeline.
 
 - **CMO**, Kendish Bake: student business selected for the Mandiri Seed Capital program, Universitas Andalas (Oct 2025)
 - **Intern**, UPTD BSPTH Dinas Kehutanan Provinsi Sumatera Barat (Jan – Feb 2025)
-- **Head of DPA**, HMSI Universitas Andalas (2024/2025)
-- **Staff, Commission II (Legislation)**, DPM KM FTI Universitas Andalas (2023/2024)
+
+## Campus organizations
+
+- Head of DPA, HMSI Universitas Andalas (2024/2025)
+- Staff, Commission II (Legislation), DPM KM FTI Universitas Andalas (2023/2024)
 
 ## Certifications
 
