@@ -29,7 +29,6 @@ every project ships with automated tests and a green CI pipeline.
 
 ## Experience
 
-- **CMO**, Kendish Bake: student business selected for the Mandiri Seed Capital program, Universitas Andalas (Oct 2025)
 - **Intern**, UPTD BSPTH Dinas Kehutanan Provinsi Sumatera Barat (Jan – Feb 2025)
 
 ## Campus organizations
