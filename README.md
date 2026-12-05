@@ -12,18 +12,18 @@ every project ships with automated tests and a green CI pipeline.
 | Project | What it does | Stack |
 |---------|--------------|-------|
 | [tracebase](https://github.com/muhammaddani/tracebase) | Multi-tenant AI knowledge workspace: hybrid RAG with inline citations, RBAC, and an audit trail | Next.js, TypeScript, PostgreSQL + pgvector, Prisma, Gemini |
+| [toolgate](https://github.com/muhammaddani/toolgate) | Zero-Trust MCP security firewall & HITL approval gateway: SHA-256 tool pinning, Policy-as-Code, DLP, hash-chained audit logs | Go, MCP, SQLite, SSE |
 | [redprobe](https://github.com/muhammaddani/redprobe) | Automated AI red-team & OWASP LLM security gate for CI/CD with canary isolation checks and SARIF 2.1.0 | Python, httpx, Pydantic, Typer, GitHub Actions |
 | [bayarsekali](https://github.com/muhammaddani/bayarsekali) | A paywall that people and AI agents can both pay, settled on Solana via the x402 protocol | JavaScript, Solana, x402, MCP, Azure |
 | [envparity](https://github.com/muhammaddani/envparity) | Finds env variables used in code but missing from `.env.example`, and the reverse | JavaScript, zero dependencies |
 | [notes-api](https://github.com/muhammaddani/notes-api) | REST API for notes: full CRUD, search, pagination, auto-generated docs | Python, FastAPI, SQLAlchemy, pytest |
-| [bugfix-case-study](https://github.com/muhammaddani/bugfix-case-study) | Debugging case study: 4 real bugs found and fixed, with tests proving each fix | Python, pytest |
 
 ## Skills
 
-- **Languages:** Python, JavaScript, TypeScript, PHP, Java, Kotlin, SQL
+- **Languages:** Python, TypeScript, JavaScript, Go, PHP, Java, Kotlin, SQL
 - **Web:** Next.js, React, Node.js / Express, Laravel, FastAPI, Bootstrap
 - **Data:** PostgreSQL (pgvector), MySQL, SQLite, Prisma, SQLAlchemy, data analysis
-- **AI & Security:** RAG pipelines, Gemini API, OWASP LLM security testing, AI red-teaming, SARIF / Code Scanning
+- **AI & Security:** RAG pipelines, MCP security, Gemini API, OWASP LLM red-teaming, Policy-as-Code, DLP, SARIF / Code Scanning
 - **Quality:** pytest, test-driven debugging, GitHub Actions CI
 - **Cloud:** Azure, Google Cloud, cloud computing fundamentals (Microsoft Learn)
 
