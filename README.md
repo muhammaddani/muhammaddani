@@ -16,12 +16,12 @@ every project ships with automated tests and a green CI pipeline.
 | [redprobe](https://github.com/muhammaddani/redprobe) | Automated AI red-team & OWASP LLM security gate for CI/CD with canary isolation checks and SARIF 2.1.0 | Python, httpx, Pydantic, Typer, GitHub Actions |
 | [bayarsekali](https://github.com/muhammaddani/bayarsekali) | A paywall that people and AI agents can both pay, settled on Solana via the x402 protocol | JavaScript, Solana, x402, MCP, Azure |
 | [envparity](https://github.com/muhammaddani/envparity) | Finds env variables used in code but missing from `.env.example`, and the reverse | JavaScript, zero dependencies |
-| [notes-api](https://github.com/muhammaddani/notes-api) | REST API for notes: full CRUD, search, pagination, auto-generated docs | Python, FastAPI, SQLAlchemy, pytest |
+| [hookrelay](https://github.com/muhammaddani/hookrelay) | Event-driven webhook delivery & DLQ platform: HMAC-SHA256 signing, idempotency keys, worker pool, retries, SSRF guard, Prometheus | Go, SQLite, Prometheus, k6 |
 
 ## Skills
 
 - **Languages:** Python, TypeScript, JavaScript, Go, PHP, Java, Kotlin, SQL
-- **Web:** Next.js, React, Node.js / Express, Laravel, FastAPI, Bootstrap
+- **Web & Backend:** Next.js, React, Node.js / Express, Laravel, FastAPI, REST/Webhooks, Event-Driven Systems, Prometheus
 - **Data:** PostgreSQL (pgvector), MySQL, SQLite, Prisma, SQLAlchemy, data analysis
 - **AI & Security:** RAG pipelines, MCP security, Gemini API, OWASP LLM red-teaming, Policy-as-Code, DLP, SARIF / Code Scanning
 - **Quality:** pytest, test-driven debugging, GitHub Actions CI
