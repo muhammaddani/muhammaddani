@@ -8,7 +8,13 @@ every project ships with automated tests and a green CI pipeline.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-daninoar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daninoar)
 [![GitHub](https://img.shields.io/badge/GitHub-muhammaddani-181717?logo=github&logoColor=white)](https://github.com/muhammaddani)
 
-## Featured projects
+## Flagship project · Register AI
+
+A Rust information system for reviewing AI use within an organization. Requesters submit use cases and evidence, reviewers assess risk and document their decisions, and auditors can export and replay each revision to check its consistency. The browser demo lets visitors try all three roles in the same tab. Built with Rust, Axum, redb, and WebAssembly.
+
+[Try the live demo](https://muhammaddani.github.io/ai-governance-register/) · [View the repository](https://github.com/muhammaddani/ai-governance-register)
+
+## Other projects
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
