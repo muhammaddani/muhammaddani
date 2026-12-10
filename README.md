@@ -18,10 +18,11 @@ every project ships with automated tests and a green CI pipeline.
 | [bayarsekali](https://github.com/muhammaddani/bayarsekali) | A paywall that people and AI agents can both pay, settled on Solana via the x402 protocol | JavaScript, Solana, x402, MCP, Azure |
 | [envparity](https://github.com/muhammaddani/envparity) | Finds env variables used in code but missing from `.env.example`, and the reverse | JavaScript, zero dependencies |
 | [hookrelay](https://github.com/muhammaddani/hookrelay) | Event-driven webhook delivery & DLQ platform: HMAC-SHA256 signing, idempotency keys, worker pool, retries, SSRF guard, Prometheus | Go, SQLite, Prometheus, k6 |
+| [payment-reconcile](https://github.com/muhammaddani/payment-reconcile) · [Release v0.1.1](https://github.com/muhammaddani/payment-reconcile/releases/tag/v0.1.1) | Reconciles invoice and settlement CSVs by payment reference and flags missing, mismatched, or duplicate records | Rust, CSV, GitHub Actions |
 
 ## Skills
 
-- **Languages:** Python, TypeScript, JavaScript, Go, PHP, Java, Kotlin, SQL
+- **Languages:** Python, TypeScript, JavaScript, Go, Rust, PHP, Java, Kotlin, SQL
 - **Web & Backend:** Next.js, React, Node.js / Express, Laravel, FastAPI, REST/Webhooks, Event-Driven Systems, Prometheus
 - **Data:** PostgreSQL (pgvector), MySQL, SQLite, Prisma, SQLAlchemy, data analysis
 - **AI & Security:** RAG pipelines, MCP security, Gemini API, OWASP LLM red-teaming, Policy-as-Code, DLP, SARIF / Code Scanning
