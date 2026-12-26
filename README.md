@@ -23,8 +23,8 @@ A Rust information system for reviewing AI use within an organization. Requester
 | [redprobe](https://github.com/muhammaddani/redprobe) | Automated AI red-team & OWASP LLM security gate for CI/CD with canary isolation checks and SARIF 2.1.0 | Python, httpx, Pydantic, Typer, GitHub Actions |
 | [bayarsekali](https://github.com/muhammaddani/bayarsekali) | A paywall that people and AI agents can both pay, settled on Solana via the x402 protocol | JavaScript, Solana, x402, MCP, Azure |
 | [envparity](https://github.com/muhammaddani/envparity) | Finds env variables used in code but missing from `.env.example`, and the reverse | JavaScript, zero dependencies |
-| [hookrelay](https://github.com/muhammaddani/hookrelay) | Event-driven webhook delivery & DLQ platform: HMAC-SHA256 signing, idempotency keys, worker pool, retries, SSRF guard, Prometheus | Go, SQLite, Prometheus, k6 |
-| [payment-reconcile](https://github.com/muhammaddani/payment-reconcile) · [Release v0.2.0](https://github.com/muhammaddani/payment-reconcile/releases/tag/v0.2.0) | Reconciles Xendit and Stripe payouts against bank deposits and flags missing, mismatched, or duplicate records | Rust, CSV, GitHub Actions |
+| [hookrelay](https://github.com/muhammaddani/hookrelay) | Event-driven webhook delivery & DLQ platform: tenant-scoped API keys, HMAC-SHA256 signing, idempotency keys, crash recovery, SSRF guard, Prometheus | Go, SQLite, Prometheus, k6 |
+| [payment-reconcile](https://github.com/muhammaddani/payment-reconcile) · [Release v1.0.0](https://github.com/muhammaddani/payment-reconcile/releases/tag/v1.0.0) | Reconciles Xendit and Stripe payouts against bank deposits, flags missing, mismatched, or duplicate records, and saves checksums of its inputs and report | Rust, CSV, GitHub Actions |
 
 ## Skills
 
